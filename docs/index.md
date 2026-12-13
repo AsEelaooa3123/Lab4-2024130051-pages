@@ -1,28 +1,28 @@
-\# 个人简历
+# 个人简历
 
 
 
-\## 基本信息
+## 基本信息
 
 
 
-\- 姓名：ALZAHRANI ASEEL HASSAN H
+- 姓名：ALZAHRANI ASEEL HASSAN H
 
-\- 中文名：阿塞尔
+- 中文名：阿塞尔
 
-\- 学号：2024130051
+- 学号：2024130051
 
-\- 学校：哈尔滨工业大学
+- 学校：哈尔滨工业大学
 
-\- 学院：计算学部
+- 学院：计算学部
 
-\- 专业：软件工程
+- 专业：软件工程
 
-\- GitHub：\[AsEelaooa3123](https://github.com/AsEelaooa3123)
+- GitHub：[AsEelaooa3123](https://github.com/AsEelaooa3123)
 
 
 
-\## 教育背景
+## 教育背景
 
 
 
@@ -30,25 +30,25 @@
 
 
 
-\## 专业技能
+## 专业技能
 
 
 
-\- Python
+- Python
 
-\- Java
+- Java
 
-\- Git 与 GitHub
+- Git 与 GitHub
 
-\- Maven 与 JUnit
+- Maven 与 JUnit
 
-\- GitHub Actions
+- GitHub Actions
 
-\- DevOps 基础
+- DevOps 基础
 
 
 
-\## 学习目标
+## 学习目标
 
 
 
@@ -58,11 +58,11 @@
 
 
 
-\## 内容导航
+## 内容导航
 
 
 
-\- \[项目经历](projects.md)
+- [项目经历](projects.md)
 
-\- \[专业技能](skills.md)
+- [专业技能](skills.md)
 
