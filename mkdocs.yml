@@ -1,0 +1,23 @@
+site_name: "阿塞尔的个人主页"
+site_description: "Personal Portfolio - HIT Software Engineering"
+site_author: "ALZAHRANI ASEEL HASSAN H"
+
+theme:
+  name: material
+  language: zh
+  palette:
+    primary: indigo
+    accent: blue
+  features:
+    - navigation.tabs
+    - navigation.top
+
+nav:
+  - 首页: index.md
+  - 项目经历: projects.md
+  - 专业技能: skills.md
+
+repo_name: AsEelaooa3123
+repo_url: https://github.com/AsEelaooa3123
+
+copyright: "Copyright © 2026 ASEEL"
